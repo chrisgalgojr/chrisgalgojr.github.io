@@ -19,9 +19,9 @@ title: "Curriculum Vitae"
 # _**Selected Publications**_
 For a full list of publications, see [Google Scholar](https://scholar.google.ca/citations?user=3R9ZhooAAAAJ&hl=en)
 
-- **Galgo, C. J.,** et al. Fair Business Models for Climate-Smart Agriculture: A Design Science Approach. *Business Strategy and the Environment*. [Article](https://onlinelibrary.wiley.com/doi/full/10.1002/bse.71767)
-- **Galgo, C. J.,** et al. Harvesting Value! Exploring How Climate-Smart Agriculture Practices Change Farm Business Models. *Business Strategy and the Environment*. [Article](https://onlinelibrary.wiley.com/doi/abs/10.1002/bse.70205)
-- Isakhanyan, G., **Galgo, C. J.,** et al. Business strategies towards climate-smart agriculture in Europe: A literature review. *Business Strategy and the Environment*. [Article](https://onlinelibrary.wiley.com/doi/full/10.1002/bse.3741)
+- **Galgo, C. J.,** et al. (2026). *Fair Business Models for Climate-Smart Agriculture: A Design Science Approach.* [Article](https://onlinelibrary.wiley.com/doi/full/10.1002/bse.71767)
+- **Galgo, C.,** Isakhanyan, G., Bijman, J., Otter, V., & Gemtou, M. (2026). *Harvesting Value! Exploring How Climate-Smart Agriculture Practices Change Farm Business Models in Europe.* [Article](https://onlinelibrary.wiley.com/doi/10.1002/bse.70205)
+- **Isakhanyan, G., Galgo, C. J.,** Gemtou, M., & Pedersen, S. M. (2024). *Business strategies towards climate-smart agriculture in Europe: A literature review.* [Article](https://onlinelibrary.wiley.com/doi/10.1002/bse.3741)
 
 # _**Peer-Review Service**_
 * Peer reviewer for *Cogent Food & Agriculture* and *Thunderbird International Business Review*
