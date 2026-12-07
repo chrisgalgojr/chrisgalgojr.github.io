@@ -7,18 +7,16 @@ Transdisciplinary and design-science oriented researcher with around 9 years of 
 
 I apply design science research and mixed method research approaches to explore, develop and evaluate practical and evidence-informed solutions to complex organisational and sustainability challenges. My work contributes to the transition towards more fair and sustainable food systems.
 
-My broader interests include sustainability transitions, organisational change, and climate-change and business model innovation.
-
 ### Areas of Expertise
 
 - Project management and support
 - Design Science Research
 - Stakeholder Engagement
-- Change management
 - Food systems transitions
 - Fair business model innovation
 - Climate-smart agriculture
-- Value chain and rural development 
+- Value chain and rural development
+- Change management
 
 ## Connect 
 
