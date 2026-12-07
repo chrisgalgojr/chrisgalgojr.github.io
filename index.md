@@ -3,7 +3,7 @@ layout: page
 title: "Home"
 ---
 
-Transdisciplinary and design-science oriented researcher with around 9 years of combined experience in agricultural extension, university teaching and multi-stakeholder research projects focused on value chain development and business model innovation towards fair and sustainability transitions. 
+Transdisciplinary and design-science oriented researcher with around 9 years of combined experience in agricultural extension, university teaching and multi-stakeholder research projects focused on value chain development and business model innovation towards fair and sustainability transitions in agrifood. 
 
 I apply design science research and mixed method research approaches to explore, develop and evaluate practical and evidence-informed solutions to complex organisational and sustainability challenges. My work contributes to the transition towards more fair and sustainable food systems.
 
